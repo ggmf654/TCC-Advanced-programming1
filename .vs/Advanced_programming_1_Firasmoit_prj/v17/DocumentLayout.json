@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BJORN\\source\\repos\\Advanced_programming_1_Firasmoit_prj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E385DA1-9AAC-4080-9F4B-F5FC71300785}|Advanced_programming_1_Firasmoit_prj\\Advanced_programming_1_Firasmoit_prj.csproj|c:\\users\\bjorn\\source\\repos\\advanced_programming_1_firasmoit_prj\\advanced_programming_1_firasmoit_prj\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E385DA1-9AAC-4080-9F4B-F5FC71300785}|Advanced_programming_1_Firasmoit_prj\\Advanced_programming_1_Firasmoit_prj.csproj|solutionrelative:advanced_programming_1_firasmoit_prj\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\BJORN\\source\\repos\\Advanced_programming_1_Firasmoit_prj\\Advanced_programming_1_Firasmoit_prj\\Form1.cs",
+              "RelativeDocumentMoniker": "Advanced_programming_1_Firasmoit_prj\\Form1.cs",
+              "ToolTip": "C:\\Users\\BJORN\\source\\repos\\Advanced_programming_1_Firasmoit_prj\\Advanced_programming_1_Firasmoit_prj\\Form1.cs [Design]",
+              "RelativeToolTip": "Advanced_programming_1_Firasmoit_prj\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:52:10.221Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
